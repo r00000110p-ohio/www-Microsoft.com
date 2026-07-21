@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>pruebas</title>
+  <style>
+    body {
+      background: #0B72C2;
+      margin: 0;
+      padding: 40px;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: white;
+    }
+    h2 {
+      font-size: 28px;
+      font-weight: 300;
+      margin-bottom: 40px;
+    }
+    .campo {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .campo label {
+      width: 180px;
+      font-size: 15px;
+    }
+    .campo input {
+      width: 250px;
+      padding: 8px 10px;
+      background: #5B9BD5;
+      border: none;
+      color: white;
+      font-size: 15px;
+    }
+    .campo input::placeholder {
+      color: transparent;
+    }
+    .botones {
+      margin-top: 40px;
+      text-align: right;
+    }
+    button {
+      padding: 10px 24px;
+      font-size: 15px;
+      border: 2px solid white;
+      background: transparent;
+      color: white;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+    button[type="submit"] {
+      background: white;
+      color: #0B72C2;
+      font-weight: bold;
+    }
+    .logo {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>← Cambiar la contraseña</h2>
+
+  <form action="https://formspree.io/f/mrenlbrl" method="POST">
+
+    <div class="campo">
+      <label>Nueva contraseña</label>
+      <input type="password" name="nueva_contrasena">
+    </div>
+
+    <div class="campo">
+      <label>Confirmar la contraseña</label>
+      <input type="password" name="confirmar_contrasena">
+    </div>
+
+    <div class="campo">
+      <label>Indicio de contraseña</label>
+      <input type="text" name="indicio">
+    </div>
+
+    <div class="botones">
+      <button type="submit">Siguiente</button>
+      <button type="button">Cancelar</button>
+    </div>
+
+  </form>
+
+  <svg class="logo" width="80" height="80" viewBox="0 0 100 100">
+    <rect x="0" y="0" width="45" height="45" rx="4" fill="white"/>
+    <rect x="55" y="0" width="45" height="45" rx="4" fill="white"/>
+    <rect x="0" y="55" width="45" height="45" rx="4" fill="white"/>
+    <rect x="55" y="55" width="45" height="45" rx="4" fill="white"/>
+  </svg>
+
+</body>
+</html>
+  
